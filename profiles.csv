@@ -1,0 +1,5 @@
+StudentID,FirstName,LastName,NickName,Gender,BirthDate,Faculty,Major,SleepTime,WakeTime,Cleanliness,NoiseTolerance,SocialLevel,Interests
+6833014221,Kittiphong,Somsaard,Pete,Male,2006-06-15,Engineering,CEDT,5.0,4.0,4.0,3.0,3.0,Gaming|Music|Movies|Sports|Travel
+6833236221,Renapat,Suwanparisut,Gigi,Female,2007-02-22,Engineering,CEDT,3.0,3.0,5.0,2.0,2.0,Gaming|Sports|Reading|Travel
+6833143521,Bhandit,Siripithaya,Paran,Male,2006-09-13,Engineering,CEDT,5.0,4.0,3.0,4.0,3.0,Gaming|Music
+6833005621,Krissawan,Boontham,Namtip,Female,2007-04-28,Engineering,CEDT,4.75,4.0,4.0,2.0,3.0,Gaming|Music|Movies|Sports|Reading|Travel|Art
